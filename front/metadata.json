@@ -1,0 +1,6 @@
+{
+  "name": "Todo Work",
+  "description": "برنامه مدیریت کارهای روزمره به زبان فارسی همراه با پوسته‌ها و حالت‌های تیره و روشن متنوع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
